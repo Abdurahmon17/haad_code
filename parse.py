@@ -1,0 +1,9 @@
+from urllib.request import urlopen
+from bs4 import BeautifulSoup
+
+url = urlopen("http://www.megacorpone.com")
+
+page = url.read()
+soup = BeautifulSoup(page, features="html.parser")
+
+print(soup)
